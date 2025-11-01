@@ -19,7 +19,7 @@
         </h3>
     </div>
 </div>
-{{-- <div class="content-wrapper">
+<div class="content-wrapper">
     <div class="page-header">
         <h3 class="page-title">
             Inicio
@@ -625,7 +625,7 @@
         </div>
     </div>
     </div>
-</div> --}}
+</div>
 @endsection
 
 @push('js')

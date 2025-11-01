@@ -193,9 +193,7 @@
         </div>
       </div>
       <!-- partial -->
-      <!-- partial:partials/_sidebar.html -->
       <x-sidebar></x-sidebar>
-      <!-- partial -->
       <div class="main-panel">
         @yield('content')
         <!-- content-wrapper ends -->

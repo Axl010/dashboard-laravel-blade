@@ -61,7 +61,6 @@
                                                         <i class="fa fa-check"></i>
                                                     </button>
                                                 @endif
-                                                
                                             </form>
                                         </td>
                                     </tr>
